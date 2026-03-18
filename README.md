@@ -1,0 +1,2 @@
+# Enhanced-RFM-Model-for-E-commerce-User-Portrait
+This project focuses on constructing e-commerce user portraits through data analysis. By leveraging user behavior data, we aim to understand characteristics of e-commerce users in the "post-epidemic" era, build comprehensive user profiles, and provide actionable recommendations for e-commerce platforms to optimize operations and enhance experience.
